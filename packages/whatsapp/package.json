@@ -1,0 +1,12 @@
+{
+    "version":  "0.0.1",
+    "name":  "@veriforme/whatsapp",
+    "main":  "./dist/index.js",
+    "scripts":  {
+                    "typecheck":  "tsc -p tsconfig.json --noEmit",
+                    "build":  "tsc -p tsconfig.json"
+                },
+    "type":  "module",
+    "types":  "./dist/index.d.ts",
+    "private":  true
+}
