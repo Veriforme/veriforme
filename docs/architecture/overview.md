@@ -56,9 +56,16 @@ and auditable without logging secret material.
 3. The adapter validates the inbound webhook.
 4. The core validates identity, tenant and challenge binding.
 5. Authorized TOTP generation or verification is performed.
-6. The authentication result is delivered through an approved flow.
-7. The relying party completes authentication.
-8. Challenge consumption and replay controls are enforced.
+6. Applicable replay prevention and challenge consumption
+   controls are atomically enforced.
+7. A challenge-bound result is delivered through an approved flow.
+8. The relying party completes authentication.
+
+A verification result must not indicate success before the
+applicable replay and challenge consumption transaction commits.
+
+The responsibilities of the TOTP generator and verifier
+must be specified separately for each integration.
 
 Exact enrollment, delivery and integration contracts
 require separate protocol specifications.
