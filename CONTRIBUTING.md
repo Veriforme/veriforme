@@ -1,7 +1,7 @@
 # Contributing to Veriforme
 
-We welcome contributions to Veriforme's open-source
-authentication infrastructure.
+External code contributions are currently paused.
+Usage feedback and bug reports remain welcome.
 
 ## Getting started
 

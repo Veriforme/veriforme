@@ -70,3 +70,18 @@ phishing resistance or regulatory compliance.
 Apache License 2.0.
 
 Copyright 2026 Winner Le Paradoxe Konou.
+
+## Repository scope
+
+This public repository contains open-source protocol
+components and developer tooling.
+
+The Veriforme hosted authentication service is developed
+separately. Its production implementation is not part
+of this repository.
+
+Planned service capabilities do not imply that their
+implementations will be released under Apache 2.0.
+
+Usage feedback and bug reports are welcome.
+Active recruitment of code contributors is currently paused.

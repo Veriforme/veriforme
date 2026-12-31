@@ -47,3 +47,18 @@ weakened in the open-source distribution.
 
 Governance may evolve as the project and its
 maintainer community develop.
+
+## Hosted service boundary
+
+The public project and hosted authentication service
+have distinct responsibilities.
+
+Published open-source components remain subject to
+their applicable licenses.
+
+The hosted service, production infrastructure,
+commercial publisher accounts and commercial
+relationships are controlled by their respective owners.
+
+Participation in the public project does not confer
+ownership of the hosted service or its commercial assets.
