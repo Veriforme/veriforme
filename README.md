@@ -84,4 +84,4 @@ Planned service capabilities do not imply that their
 implementations will be released under Apache 2.0.
 
 Usage feedback and bug reports are welcome.
-Active recruitment of code contributors is currently paused.
+Contributions to public components are welcome.

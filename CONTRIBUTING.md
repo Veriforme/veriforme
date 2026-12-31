@@ -1,6 +1,6 @@
 # Contributing to Veriforme
 
-External code contributions are currently paused.
+We welcome contributions to Veriforme's open-source components.
 Usage feedback and bug reports remain welcome.
 
 ## Getting started
